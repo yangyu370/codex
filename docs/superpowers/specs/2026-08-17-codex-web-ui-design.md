@@ -374,4 +374,3 @@ The first release is successful when the owner can:
 9. recover access to persisted threads after an app-server restart; and
 10. receive a clear compatibility diagnostic instead of a blank or crashed UI
     when an installed Codex version lacks a required method or field.
-
